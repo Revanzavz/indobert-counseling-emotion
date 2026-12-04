@@ -1,0 +1,8 @@
+kode,kode_tahap2,id,label_baru,isyarat_baru,catatan,sumber
+N015,T0787,ed_02253,fear,tersirat,"Gejala mendadak (kelopak mata jatuh), sejalan dengan V137",Batch 6 (latih)
+N017,T0804,ed_02699,anger,tersirat,"Gangguan berulang dari hewan peliharaan, sejalan dengan V146",Batch 6 (latih)
+N021,T0691,ed_01232,ambigu,tersirat,"Menabrak lalu berbohong: bersalah atau takut ketahuan, sejalan dengan V166",Batch 6 (latih)
+N103,T0512,ed_01561,ambigu,tersirat,"Menabrak lalu pergi: rasa bersalah, sejalan dengan V077",Batch 6 (latih)
+N113,T0345,ed_02683,ambigu,tersirat,"Panggilan yang mengguncang, arah emosinya tidak jelas",Batch 6 (latih)
+V108,,ed_02066,neutral,tidak ada,disamakan dengan N055 (pindah ke kota baru tetap neutral),Batch 5 (validasi)
+V151,,ed_00200,neutral,tidak ada,"pujian biasa, disamakan dengan N004 dan N105",Batch 5 (validasi)

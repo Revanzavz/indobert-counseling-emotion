@@ -1,0 +1,7 @@
+seed,selisih,ci_bawah,ci_atas,p_bootstrap,pembanding_lebih_sering_benar,dua_tahap_lebih_sering_benar,p_sign,subset,pembanding,p_holm
+3,0.003779097499595152,-0.023526132453533542,0.03055200096353259,0.792,30,26,0.6888797607233395,label bersih (366),tahap 2 saja: tahap2saja_lrsetengah_freeze_half,1.0
+3,0.002639009500592704,-0.021371005018397327,0.02646434928287589,0.838,31,35,0.7122308826373509,label bersih (366),satu tahap (CE): satutahap_ce_lrpenuh_full,1.0
+3,0.013193124819286991,-0.008890534062646666,0.0360721124352256,0.2344,34,27,0.4426260049464714,label bersih (366),"pelengkap, satu tahap weighted CE: satutahap_lrsetengah_full",
+3,-0.025975758355024043,-0.05366578517751382,-0.0004992889488111929,0.048,11,22,0.08014331245794892,tersurat + neutral (289),tahap 2 saja: tahap2saja_lrsetengah_freeze_half,0.096
+3,-0.015273296324248675,-0.03937993328039692,0.008603082968231287,0.208,13,27,0.03847730828420026,tersurat + neutral (289),satu tahap (CE): satutahap_ce_lrpenuh_full,0.208
+3,-0.016398753202820582,-0.038110872590730774,0.005362275839354374,0.1332,11,24,0.040959591511636986,tersurat + neutral (289),"pelengkap, satu tahap weighted CE: satutahap_lrsetengah_full",

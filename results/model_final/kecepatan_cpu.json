@@ -1,0 +1,8 @@
+{
+ "cpu": {
+  "muat_detik": 8.7,
+  "rata_ms": 115,
+  "p95_ms": 120,
+  "ukuran_mb": 668
+ }
+}

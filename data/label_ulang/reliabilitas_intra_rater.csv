@@ -1,0 +1,81 @@
+id,bagian,label_pertama,isyarat_pertama,label_kedua,isyarat_kedua
+ed_02628,latih,happy,tersirat,happy,tersirat
+ed_03214,uji,fear,tersirat,fear,tersirat
+ed_03814,uji,fear,tersurat,fear,tersurat
+ed_02493,uji,anger,tersurat,anger,tersurat
+ed_01528,latih,ambigu,tersirat,neutral,tidak ada
+ed_00406,latih,ambigu,tersirat,sadness,tersurat
+ed_03178,uji,anger,tersurat,anger,tersurat
+ed_02546,latih,neutral,tidak ada,neutral,tidak ada
+ed_00482,uji,neutral,tidak ada,neutral,tidak ada
+ed_03663,uji,happy,tersurat,happy,tersurat
+dd_neu_0227,uji,neutral,tidak ada,ambigu,tidak ada
+ed_01622,uji,happy,tersirat,happy,tersirat
+ed_00873,latih,neutral,tidak ada,neutral,tidak ada
+ed_03515,uji,happy,tersurat,happy,tersurat
+ed_01506,latih,fear,tersirat,fear,tersirat
+dd_neu_0497,uji,neutral,tidak ada,neutral,tidak ada
+ed_02768,latih,neutral,tidak ada,neutral,tidak ada
+ed_03095,latih,neutral,tidak ada,neutral,tidak ada
+ed_01117,latih,neutral,tidak ada,neutral,tidak ada
+dd_neu_0678,uji,neutral,tidak ada,neutral,tidak ada
+ed_02225,latih,ambigu,tersirat,sadness,tersirat
+ed_02279,latih,ambigu,tidak ada,ambigu,tidak ada
+ed_02592,latih,happy,tersurat,happy,tersurat
+ed_01858,latih,neutral,tidak ada,neutral,tidak ada
+ed_01154,latih,neutral,tidak ada,ambigu,tersirat
+ed_02322,uji,neutral,tidak ada,neutral,tidak ada
+ed_02510,latih,sadness,tersirat,sadness,tersirat
+ed_00961,latih,ambigu,tersurat,ambigu,tersurat
+ed_02220,latih,neutral,tidak ada,neutral,tidak ada
+ed_03019,latih,anger,tersirat,anger,tersirat
+ed_00758,latih,anger,tersurat,anger,tersurat
+ed_03746,uji,fear,tersurat,fear,tersurat
+ed_01863,uji,sadness,tersirat,sadness,tersirat
+ed_02227,latih,happy,tersurat,happy,tersurat
+ed_01025,uji,sadness,tersurat,sadness,tersurat
+ed_00445,uji,fear,tersurat,ambigu,tersurat
+ed_01490,uji,ambigu,tersirat,anger,tersurat
+ed_03560,uji,sadness,tersirat,sadness,tersirat
+ed_03630,latih,anger,tersirat,anger,tersirat
+ed_00446,uji,anger,tersurat,anger,tersurat
+ed_00364,latih,happy,tersirat,neutral,tidak ada
+ed_02786,latih,ambigu,tersirat,ambigu,tersirat
+ed_00545,uji,fear,tersurat,fear,tersirat
+ed_02085,uji,neutral,tidak ada,neutral,tidak ada
+dd_neu_0174,uji,neutral,tidak ada,neutral,tidak ada
+ed_03776,latih,sadness,tersurat,sadness,tersirat
+ed_02645,latih,happy,tersirat,happy,tersurat
+ed_00751,latih,happy,tersirat,neutral,tidak ada
+ed_01235,latih,fear,tersirat,fear,tersirat
+ed_01835,uji,anger,tersurat,anger,tersurat
+ed_00840,latih,ambigu,tersurat,sadness,tersurat
+ed_03828,latih,sadness,tersirat,sadness,tersirat
+ed_03296,uji,happy,tersurat,happy,tersurat
+ed_02348,uji,happy,tersirat,neutral,tidak ada
+ed_02462,latih,anger,tersirat,anger,tersirat
+ed_01958,latih,neutral,tidak ada,neutral,tidak ada
+ed_01645,uji,happy,tersurat,happy,tersurat
+dd_neu_0716,uji,neutral,tidak ada,neutral,tidak ada
+ed_01183,latih,happy,tersurat,happy,tersurat
+dd_neu_0477,uji,neutral,tidak ada,neutral,tidak ada
+ed_01110,uji,neutral,tidak ada,neutral,tidak ada
+ed_03284,latih,neutral,tidak ada,neutral,tidak ada
+ed_02499,uji,sadness,tersirat,ambigu,tersirat
+ed_01874,latih,neutral,tidak ada,neutral,tidak ada
+ed_02285,uji,sadness,tersurat,sadness,tersurat
+ed_02187,latih,neutral,tidak ada,ambigu,tersirat
+ed_02603,uji,ambigu,tersirat,ambigu,tersirat
+ed_00820,uji,neutral,tidak ada,neutral,tidak ada
+ed_03743,uji,fear,tersurat,fear,tersurat
+ed_03201,uji,anger,tersirat,anger,tersirat
+ed_03402,latih,fear,tersirat,fear,tersirat
+ed_00309,latih,anger,tersirat,ambigu,tersirat
+ed_00441,uji,happy,tersurat,happy,tersurat
+ed_02097,latih,anger,tersurat,anger,tersurat
+ed_03413,latih,neutral,tidak ada,neutral,tidak ada
+ed_02433,uji,anger,tersirat,anger,tersirat
+ed_03262,uji,ambigu,tersirat,ambigu,tersirat
+ed_00894,uji,anger,tersirat,anger,tersirat
+ed_00871,uji,neutral,tidak ada,neutral,tidak ada
+ed_03788,latih,sadness,tersirat,sadness,tersirat

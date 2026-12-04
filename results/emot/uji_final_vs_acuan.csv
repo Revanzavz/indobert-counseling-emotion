@@ -1,0 +1,8 @@
+,nilai
+selisih macro F1 (final - acuan),-0.0447083213559859
+CI 95% bawah,-0.05906614785778683
+CI 95% atas,-0.031137407382397793
+p bootstrap,0.0
+hanya benar pada model final,290.0
+hanya benar pada model acuan,524.0
+p McNemar,1.980421657191109e-16
