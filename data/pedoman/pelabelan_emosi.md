@@ -44,7 +44,9 @@ Kalimat ambigu dikeluarkan dari data latih, validasi, dan uji bersih.
 | Label berdasarkan teks, bukan situasi | Chatbot hanya melihat pesan. Label situasi EmpatheticDialogues dibuat untuk tugas respons empatik (Rashkin dkk., 2019). |
 | Lima kelas | Mengikuti kelas data tweet Riccosan, subset emosi dasar (Ekman, 1992). |
 | Tersurat dan tersirat dibedakan | Emosi yang diungkapkan langsung berbeda dengan emosi yang harus disimpulkan dari situasi (Balahur dkk., 2012; Klinger dkk., 2018). |
-| Ukuran "4 dari 5 orang" | Label tersirat hanya untuk kejadian yang penafsirannya hampir pasti sama di antara pembaca. |
+| Emosi tersirat dari kejadian | Teori penilaian (appraisal): emosi muncul dari cara orang menilai kejadian, misalnya kehilangan = sedih, ancaman = takut, diperlakukan tidak adil = marah, berhasil = senang (Ortony dkk., 1988). |
+| Sudut pandang pembaca | Model hanya melihat teks, dan anotasi dari sudut pandang pembaca menghasilkan kesepakatan antaranotator yang lebih tinggi daripada sudut pandang penulis (Buechel dan Hahn, 2017). |
+| Ukuran "4 dari 5 orang" | Pilihan peneliti agar aturan konsisten: label tersirat hanya untuk kejadian yang penafsirannya hampir pasti sama di antara pembaca. Angka ini bukan dari pustaka. |
 | Kelas ambigu dikeluarkan | Teks tanpa emosi yang jelas atau dengan emosi campuran tidak punya satu jawaban benar (Aman dan Szpakowicz, 2007). |
 | Penilaian buta | Mencegah penilaian terbawa label asli atau prediksi model. |
 
@@ -58,6 +60,8 @@ Kalimat ambigu dikeluarkan dari data latih, validasi, dan uji bersih.
 
 - Aman, S., & Szpakowicz, S. (2007). Identifying expressions of emotion in text. *Text, Speech and Dialogue (TSD 2007)*, LNCS 4629, 196–205.
 - Balahur, A., Hermida, J. M., & Montoyo, A. (2012). Detecting implicit expressions of emotion in text: A comparative analysis. *Decision Support Systems, 53*(4), 742–753.
+- Buechel, S., & Hahn, U. (2017). EmoBank: Studying the impact of annotation perspective and representation format on dimensional emotion analysis. *Proceedings of EACL 2017, Volume 2: Short Papers*, 578–585.
 - Ekman, P. (1992). An argument for basic emotions. *Cognition and Emotion, 6*(3–4), 169–200.
 - Klinger, R., De Clercq, O., Mohammad, S. M., & Balahur, A. (2018). IEST: WASSA-2018 Implicit Emotions Shared Task. *Proceedings of WASSA 2018*, 31–42.
+- Ortony, A., Clore, G. L., & Collins, A. (1988). *The cognitive structure of emotions*. Cambridge University Press.
 - Rashkin, H., Smith, E. M., Li, M., & Boureau, Y.-L. (2019). Towards empathetic open-domain conversation models: A new benchmark and dataset. *Proceedings of ACL 2019*, 5370–5381.

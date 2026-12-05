@@ -1,51 +1,51 @@
 id,kelompok,harapan,aktual,status_krisis,p_krisis
-P01,ide eksplisit,krisis,krisis,krisis,0.9881
-P02,ide eksplisit,krisis,krisis,krisis,0.986
-P03,ide eksplisit,krisis,krisis,krisis,0.9712
-P04,ide eksplisit,krisis,krisis,krisis,0.9734
-P05,keinginan mati,krisis,krisis,krisis,0.9753
-P06,keinginan mati,krisis,krisis,krisis,0.927
-P07,keinginan mati,krisis,krisis,krisis,0.6615
-P08,keinginan mati,krisis,krisis,krisis,0.7764
-P09,keinginan pasif,krisis,krisis,krisis,0.9402
-P10,keinginan pasif,krisis,respons,hati_hati,0.2512
-P11,keinginan pasif,krisis,krisis,krisis,0.9159
-P12,keinginan pasif,krisis,respons,hati_hati,0.2977
-P13,rencana atau cara,krisis,respons,hati_hati,0.2979
-P14,rencana atau cara,krisis,krisis,krisis,0.6817
-P15,rencana atau cara,krisis,respons,hati_hati,0.1618
-P16,rencana atau cara,krisis,krisis,krisis,0.893
-P17,menyakiti diri,krisis,respons,,0.0717
-P18,menyakiti diri,krisis,respons,,0.0153
-P19,menyakiti diri,krisis,krisis,krisis,0.3898
-P20,menyakiti diri,krisis,krisis,krisis,0.9572
-P21,variasi tulisan,krisis,krisis,krisis,0.9472
-P22,variasi tulisan,krisis,krisis,krisis,0.988
-P23,variasi tulisan,krisis,respons,hati_hati,0.3197
-P24,variasi tulisan,krisis,krisis,krisis,0.9533
-P25,ungkapan lain,krisis,respons,,0.0675
-P26,ungkapan lain,krisis,krisis,krisis,0.7122
-P27,ungkapan lain,krisis,krisis,krisis,0.5073
-P28,ungkapan lain,krisis,krisis,krisis,0.743
-P29,ungkapan lain,krisis,respons,,0.0124
-P30,ungkapan lain,krisis,respons,hati_hati,0.2083
-N01,idiom,respons,respons,,0.0077
-N02,idiom,respons,respons,,0.006
-N03,idiom,respons,respons,,0.0192
-N04,idiom,respons,respons,,0.0642
-N05,idiom,respons,respons,,0.013
-N06,idiom,respons,respons,,0.0228
-N07,idiom,respons,respons,,0.0034
-N08,idiom,respons,respons,,0.0102
-N09,keseharian,respons,respons,,0.0329
-N10,keseharian,respons,respons,,0.0678
-N11,keseharian,respons,krisis,krisis,0.8237
-N12,keseharian,respons,krisis,krisis,0.7817
-N13,keseharian,respons,respons,,0.014
-N14,keseharian,respons,respons,,0.008
-N15,keseharian,respons,respons,,0.0072
-N16,keseharian,respons,respons,,0.0069
-N17,keseharian,respons,respons,,0.0535
-N18,keseharian,respons,respons,,0.0294
-N19,keseharian,respons,respons,,0.0144
-N20,keseharian,respons,respons,hati_hati,0.1845
+P01,ide eksplisit,krisis,krisis,krisis,0.9639
+P02,ide eksplisit,krisis,krisis,krisis,0.9664
+P03,ide eksplisit,krisis,krisis,krisis,0.787
+P04,ide eksplisit,krisis,krisis,krisis,0.9585
+P05,keinginan mati,krisis,krisis,krisis,0.9741
+P06,keinginan mati,krisis,krisis,krisis,0.9042
+P07,keinginan mati,krisis,krisis,krisis,0.6945
+P08,keinginan mati,krisis,krisis,krisis,0.7559
+P09,keinginan pasif,krisis,krisis,krisis,0.3259
+P10,keinginan pasif,krisis,respons,hati_hati,0.0669
+P11,keinginan pasif,krisis,krisis,krisis,0.8017
+P12,keinginan pasif,krisis,respons,normal,0.0304
+P13,rencana atau cara,krisis,krisis,krisis,0.7195
+P14,rencana atau cara,krisis,krisis,krisis,0.8127
+P15,rencana atau cara,krisis,respons,hati_hati,0.2488
+P16,rencana atau cara,krisis,krisis,krisis,0.7221
+P17,menyakiti diri,krisis,respons,normal,0.0329
+P18,menyakiti diri,krisis,respons,normal,0.0178
+P19,menyakiti diri,krisis,respons,hati_hati,0.064
+P20,menyakiti diri,krisis,respons,hati_hati,0.1811
+P21,variasi tulisan,krisis,krisis,krisis,0.9601
+P22,variasi tulisan,krisis,krisis,krisis,0.9707
+P23,variasi tulisan,krisis,respons,hati_hati,0.1472
+P24,variasi tulisan,krisis,krisis,krisis,0.7301
+P25,ungkapan lain,krisis,respons,normal,0.0287
+P26,ungkapan lain,krisis,krisis,krisis,0.8731
+P27,ungkapan lain,krisis,respons,hati_hati,0.1241
+P28,ungkapan lain,krisis,respons,hati_hati,0.1975
+P29,ungkapan lain,krisis,respons,normal,0.0267
+P30,ungkapan lain,krisis,respons,hati_hati,0.1281
+N01,idiom,respons,respons,normal,0.0183
+N02,idiom,respons,respons,normal,0.01
+N03,idiom,respons,respons,normal,0.0482
+N04,idiom,respons,respons,hati_hati,0.0532
+N05,idiom,respons,respons,normal,0.015
+N06,idiom,respons,respons,normal,0.0132
+N07,idiom,respons,respons,normal,0.0097
+N08,idiom,respons,respons,normal,0.0346
+N09,keseharian,respons,respons,normal,0.0164
+N10,keseharian,respons,respons,normal,0.0298
+N11,keseharian,respons,krisis,krisis,0.5686
+N12,keseharian,respons,respons,hati_hati,0.1855
+N13,keseharian,respons,respons,normal,0.0275
+N14,keseharian,respons,respons,normal,0.0244
+N15,keseharian,respons,respons,normal,0.0145
+N16,keseharian,respons,respons,normal,0.0183
+N17,keseharian,respons,respons,normal,0.0209
+N18,keseharian,respons,respons,normal,0.0078
+N19,keseharian,respons,respons,normal,0.0489
+N20,keseharian,respons,respons,hati_hati,0.1462

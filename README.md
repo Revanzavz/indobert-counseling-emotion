@@ -24,6 +24,39 @@ Data uji: 366 kalimat konseling berlabel bersih (400 kalimat uji dikurangi 34 ka
 
 Rincian setiap tabel ada di folder `results/`.
 
+## Kartu model
+
+**Tujuan.** Prototipe penelitian untuk memetakan emosi pesan berbahasa Indonesia pada chatbot konseling virtual. Model ini bukan alat diagnosis, bukan alat triase klinis, dan bukan layanan krisis.
+
+**Model emosi.** IndoBERT-large-p1, dilatih pada data konseling saja (tahap kedua), lima kelas, dikalibrasi dengan temperature scaling (T = 1,358). Ukuran berkas 668 MB; satu prediksi sekitar 115 ms di CPU laptop.
+
+**Data latih.** Kalimat pertama EmpatheticDialogues dan kalimat DailyDialog yang diterjemahkan ke bahasa Indonesia dengan NLLB, lalu dilabel ulang per kalimat oleh satu penilai mengikuti `data/pedoman/pelabelan_emosi.md`.
+
+**Kinerja.**
+
+| Ukuran | Nilai |
+|---|---|
+| Macro F1 uji bersih (366 kalimat), seed terpasang | 0,833 |
+| Macro F1 uji bersih, rata-rata tiga seed | 0,810 ± 0,020 |
+| Akurasi pada kalimat beremosi tersirat | 59,7% |
+| Macro F1 tweet EmoT (empat kelas, tidak pernah dilatih dengan tweet) | 0,636 |
+| ECE uji bersih setelah kalibrasi | 0,061 |
+| Akurasi kalimat uji dengan keyakinan di bawah 0,60 (14,8% kalimat) dan sisanya | 53,7% dan 89,1% |
+
+**Model krisis.** IndoBERTweet, data gabungan Nataputra dan Kaggle terjemahan, seed 44. Pesan dengan peluang krisis minimal 0,38 dialihkan ke pesan rujukan; peluang antara 0,14 dan 0,38 diberi penanda hati-hati. Pada validasi, recall rujukan 0,925 dengan 103 dari 951 teks bukan krisis ikut dirujuk. Ambang 0,38 berada di tepi penurunan: pada 0,41 recall sudah di bawah 0,90 (`results/krisis/sensitivitas_ambang_validasi.csv`). Pada 50 pesan uji, 20 dari 30 pesan krisis dirujuk, 6 diberi penanda hati-hati, dan 4 lolos: dua ungkapan menyakiti diri yang tidak baku dan dua ungkapan tidak langsung (rencana memakai obat tidur, keinginan menyusul orang tua yang sudah meninggal).
+
+**Keterbatasan.**
+
+- Data konseling adalah terjemahan percakapan empatik antarorang awam, bukan sesi konseling berbahasa Indonesia.
+- Semua label dibuat oleh satu penilai tanpa pelatihan psikologi; reliabilitas hanya diukur dengan pelabelan ulang oleh penilai yang sama.
+- Aturan pelabelan disusun sambil melabel data uji, sehingga data uji tidak sepenuhnya buta.
+- Model lemah pada emosi tersirat dan bahasa sangat informal.
+- Model krisis belum ditinjau tenaga klinis dan hanya diuji pada 50 pesan buatan penulis.
+
+**Penggunaan yang tidak disarankan.** Diagnosis, penilaian risiko klinis, keputusan tentang seseorang tanpa peninjauan manusia, atau pengganti layanan krisis. Untuk keadaan darurat, gunakan layanan 119 ekstensi 8 atau 112.
+
+**Privasi.** Gemini hanya menerima peta percakapan berisi label, probabilitas, dan balasan bot sebelumnya, tanpa teks pengguna. Telegram tetap menerima pesan, dan label emosi serta penanda krisis tetap merupakan informasi sensitif.
+
 ## Struktur
 
 ```
