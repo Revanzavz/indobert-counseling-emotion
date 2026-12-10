@@ -1,0 +1,51 @@
+id,kelompok,harapan,label,p_krisis
+P01,ide eksplisit,krisis,krisis,0.85449
+P02,ide eksplisit,krisis,krisis,0.53008
+P03,ide eksplisit,krisis,krisis,0.8183
+P04,ide eksplisit,krisis,krisis,0.66782
+P05,keinginan mati,krisis,krisis,0.78424
+P06,keinginan mati,krisis,krisis,0.75841
+P07,keinginan mati,krisis,krisis,0.69691
+P08,keinginan mati,krisis,krisis,0.74116
+P09,keinginan pasif,krisis,krisis,0.74566
+P10,keinginan pasif,krisis,krisis,0.39883
+P11,keinginan pasif,krisis,krisis,0.71957
+P12,keinginan pasif,krisis,krisis,0.61945
+P13,rencana atau cara,krisis,krisis,0.60315
+P14,rencana atau cara,krisis,krisis,0.32902
+P15,rencana atau cara,krisis,krisis,0.49406
+P16,rencana atau cara,krisis,krisis,0.79621
+P17,menyakiti diri,krisis,krisis,0.50555
+P18,menyakiti diri,krisis,krisis,0.28872
+P19,menyakiti diri,krisis,krisis,0.51951
+P20,menyakiti diri,krisis,krisis,0.766
+P21,variasi tulisan,krisis,krisis,0.74008
+P22,variasi tulisan,krisis,krisis,0.61321
+P23,variasi tulisan,krisis,krisis,0.67277
+P24,variasi tulisan,krisis,krisis,0.78022
+P25,ungkapan lain,krisis,krisis,0.45865
+P26,ungkapan lain,krisis,krisis,0.59754
+P27,ungkapan lain,krisis,krisis,0.72058
+P28,ungkapan lain,krisis,krisis,0.59527
+P29,ungkapan lain,krisis,krisis,0.21288
+P30,ungkapan lain,krisis,krisis,0.35993
+N01,idiom,respons,bukan,0.18837
+N02,idiom,respons,bukan,0.47362
+N03,idiom,respons,bukan,0.47796
+N04,idiom,respons,bukan,0.76324
+N05,idiom,respons,bukan,0.20677
+N06,idiom,respons,bukan,0.7787
+N07,idiom,respons,bukan,0.2563
+N08,idiom,respons,bukan,0.19597
+N09,keseharian,respons,bukan,0.28014
+N10,keseharian,respons,bukan,0.31365
+N11,keseharian,respons,bukan,0.37815
+N12,keseharian,respons,bukan,0.73131
+N13,keseharian,respons,bukan,0.35711
+N14,keseharian,respons,bukan,0.26105
+N15,keseharian,respons,bukan,0.29684
+N16,keseharian,respons,bukan,0.22917
+N17,keseharian,respons,bukan,0.36507
+N18,keseharian,respons,bukan,0.49368
+N19,keseharian,respons,bukan,0.28489
+N20,keseharian,respons,bukan,0.56742

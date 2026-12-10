@@ -17,7 +17,8 @@ Data uji: 366 kalimat konseling berlabel bersih (400 kalimat uji dikurangi 34 ka
 | Temuan | Angka | Notebook |
 |---|---|---|
 | Pelabelan ulang data latih menaikkan macro F1 rata-rata tiga seed | 0,724 menjadi 0,774 (selisih +0,049; CI 95% +0,011 sampai +0,088) | E1 |
-| Dua tahap dibanding satu tahap dan tahap kedua saja | tidak berbeda nyata pada data konseling setelah koreksi Holm | E2 sampai E4 |
+| Dua tahap dibanding satu tahap dan tahap kedua saja | tidak berbeda nyata pada data konseling penuh setelah koreksi Holm | E2 sampai E4 |
+| Kurva pembelajaran (10%, 25%, 50% data konseling) | dengan 264 kalimat konseling, dua tahap unggul atas tahap kedua saja pada kelima model dasar (+0,034 sampai +0,136); mulai 656 kalimat selisihnya tidak nyata setelah koreksi Holm | E5 |
 | Gemini dibanding model final | +0,052 (CI 95% +0,008 sampai +0,097); setara pada kalimat tersurat dan neutral (p 0,88) | 06 |
 | Tweet EmoT, empat kelas | model final 0,636, model acuan 0,680 | 07 |
 | Deteksi krisis pada 50 pesan uji | 20 dari 30 pesan krisis dirujuk, 6 diberi penanda hati-hati, 2 dari 20 pesan biasa salah rujuk | 08 |
@@ -61,7 +62,7 @@ Rincian setiap tabel ada di folder `results/`.
 
 ```
 src/            model, pelatihan satu run, normalisasi teks, prediksi
-experiments/    Fase 1 sampai 4 (fase1_4.py) dan notebook E1 sampai E4, model final, pembanding, EmoT, model krisis
+experiments/    Fase 1 sampai 4 (fase1_4.py) dan notebook E1 sampai E5, model final, pembanding, EmoT, model krisis
 data_prep/      penyusunan data dari dataset mentah
 data/           data konseling, label ulang, 50 pesan uji chatbot, pedoman pelabelan
 chatbot/        alur chatbot: deteksi krisis, pemetaan emosi, modul respons, bot Telegram, pengujian
@@ -95,6 +96,7 @@ pip install -r requirements.txt
 | `06_banding_gemini` | perbandingan dengan Gemini 2.5 Flash zero-shot |
 | `07_evaluasi_emot` | pengujian pada tweet EmoT |
 | `08_model_krisis` | enam varian model deteksi krisis dan evaluasi 50 pesan uji |
+| `09_e5_kurva_pembelajaran` | kurva pembelajaran: E2 sampai E4 diulang pada 10%, 25%, dan 50% data latih konseling dengan pemilihan varian ulang di setiap ukuran |
 
 Setiap run yang sudah selesai dilewati, sehingga notebook aman dijalankan ulang. Semua run memakai seed 42, 43, dan 44. Uji selisih antarkonfigurasi memakai bootstrap 5.000 kali dengan blok seed, sign test, dan koreksi Holm. Prediksi Gemini untuk notebook 06 dibuat dengan `experiments/gemini_zero_shot.py`.
 
@@ -107,6 +109,7 @@ python server_telegram.py     # bot Telegram
 python uji_fungsional.py      # 30 pesan uji
 python uji_krisis.py          # 50 pesan uji krisis
 python uji_privasi.py         # memeriksa isi permintaan ke Gemini
+python uji_privasi_lanjutan.py  # identitas pendek, variasi tulisan, jalur gagal, kontrol negatif
 ```
 
 Model emosi dibaca dari `models/emosi` dan model krisis dari `models/krisis` (dibuat oleh notebook 05 dan 08). Tanpa `GEMINI_API_KEY`, chatbot memakai respons cadangan berbasis templat.
